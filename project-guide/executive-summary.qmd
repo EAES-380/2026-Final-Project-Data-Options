@@ -9,7 +9,7 @@ engine: markdown
 Deadline
 :::
 ::: {.deadline-date}
-Executive summary due Wed, Dec 9, 2026, 5:00 pm
+Executive summary due Fri, Dec 11, 2026, 5:00 pm CT
 :::
 Worth 30 points. Format: a brief summary in the README of your repository.
 

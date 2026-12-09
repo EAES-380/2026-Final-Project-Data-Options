@@ -9,13 +9,13 @@ This guide helps you get started. You will eventually work from your own **group
 
 ## Key dates
 
-![Timeline of the proposal, presentations and executive summary deadlines.](../images/project-timeline.svg){fig-alt="Timeline: proposal due Wednesday November 11 2026; final presentations Wednesday December 2 2026 from 3:00 to 5:00 pm; executive summary due Wednesday December 9 2026 at 5:00 pm."}
+![Timeline of the proposal, presentations and executive summary deadlines.](../images/project-timeline.svg){fig-alt="Timeline: proposal due Wednesday November 11 2026; final presentations Wednesday December 9 2026; executive summary due Friday December 11 2026 at 5:00 pm CT."}
 
 | Deliverable | Due | Points |
 |---|---|---|
 | [Proposal](proposal.qmd) | Wed, Nov 11, 2026 | 20 |
-| [Presentation](presentation.qmd) | Wed, Dec 2, 2026, 3:00–5:00 pm | 50 |
-| [Executive summary](executive-summary.qmd) | Wed, Dec 9, 2026, 5:00 pm | 30 |
+| [Presentation](presentation.qmd) | Wed, Dec 9, 2026 | 50 |
+| [Executive summary](executive-summary.qmd) | Fri, Dec 11, 2026, 5:00 pm CT | 30 |
 
 <p style="font-size:.8rem;color:#5b5133;">Confirm with your instructor if anything changes.</p>
 

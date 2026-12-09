@@ -9,9 +9,9 @@ engine: markdown
 Deadline
 :::
 ::: {.deadline-date}
-Final presentations Wed, Dec 2, 2026, 3:00–5:00 pm
+Final presentations Wed, Dec 9, 2026
 :::
-Worth 50 points. Format: 5 minutes maximum, with an R Markdown (xaringan) slide deck, presented live or as a pre-recorded video.
+Worth 50 points. Format: 5 minutes maximum, with an R Markdown (xaringan) slide deck, presented live or as a pre-recorded video. Recordings are due Wed, Dec 9, 2026.
 
 ::: {.deadline-small}
 Confirm with your instructor if anything changes.
