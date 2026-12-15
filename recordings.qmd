@@ -1,0 +1,127 @@
+---
+title: "Recordings"
+subtitle: "Fall 2026 final project presentations — watch your classmates' work"
+---
+
+Fall 2026 final project presentations — watch your classmates' work. Each group's recorded presentation (5 minutes maximum) is below, along with a link to the group's project repository. If a video does not play in your browser, use the download link beneath it.
+
+## Alaskan Permafrost
+
+*Tracking Changes in the Alaskan Permafrost after Wildfires: An Analysis of Permafrost Depth and Temperature*
+
+Presenters: Emma and Sydne
+
+[Group repository](https://github.com/EAES-380/Final-Project-Alaskan-Permafrost-)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/alaskan-permafrost.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/alaskan-permafrost.mp4)
+
+## Dirty Bong Water
+
+*Hydrological Analysis of Daily Water Stage and Streamflow Data in Wetlands: Harvard Forest, Massachusetts*
+
+Presenters: Miya, Charlotte, and Hannah
+
+[Group repository](https://github.com/EAES-380/final-project-dirty-bong-water)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/dirty-bong-water.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/dirty-bong-water.mp4)
+
+## Fecal Feasters
+
+*Burn Baby Burn: Suspected Effects of Alaskan Wildfires on Local Permafrost*
+
+Presenters: Em, Jake, and Hamza
+
+[Group repository](https://github.com/EAES-380/the-fecal-feasters)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/fecal-feasters.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/fecal-feasters.mp4)
+
+## J-N-M
+
+*Precipitation Patterns Across California: Implications for Urban Flooding*
+
+Presenters: Jasmine, Monse, and Natalie
+
+[Group repository](https://github.com/EAES-380/Final-Group-Project---J-N-M)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/j-n-m.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/j-n-m.mp4)
+
+## JOJOS
+
+*Alaskan Wildfires Effects on Permafrost: Based on Soil Temperatures*
+
+Presenters: Gen, Britta, and Maysoon
+
+[Group repository](https://github.com/EAES-380/final-project-JOJOS)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/jojos.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/jojos.mp4)
+
+## Redboat (RedBoatExperiences420)
+
+*Got Sap? Sap Releasal Rates from Trees*
+
+Presenters: Safa, Noah, and Mario
+
+[Group repository](https://github.com/EAES-380/final-project-redboatexperiences420)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/redboat.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/redboat.mp4)
+
+## TBD
+
+*Deforestation and Daily Streamflow at Hubbard Brook*
+
+[Group repository](https://github.com/EAES-380/final-project-TBD)
+
+This group's recording is hosted on Zoom: [Watch the TBD recording on Zoom](https://uic.zoom.us/rec/share/TOBsrxW_Z2RyXWjO4PX0oxgMZTMhfB5esR5EnD8MguXZ29f9R70u6b78QFPhsAqO.s9rh12A1j2PxH0sl)
+
+## Team Alpha
+
+*Michigan Weather Patterns: From 1988 to Present*
+
+Presenters: Kevin, Hannah, and Mo
+
+[Group repository](https://github.com/EAES-380/Team-Alpha-final-project)
+
+```{=html}
+<video controls preload="metadata" style="width:100%;max-width:960px;" src="recordings/team-alpha.mp4">
+  Your browser does not support embedded video. Use the download link below.
+</video>
+```
+
+[Download video (MP4)](https://github.com/EAES-380/2026-Final-Project-Data-Options/releases/download/final-presentations-2026/team-alpha.mp4)
+
