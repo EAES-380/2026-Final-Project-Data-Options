@@ -8,6 +8,7 @@ project:
     - climate/*.qmd
     - hydrology/*.qmd
     - geophysics/*.qmd
+    - recordings.qmd
 
 website:
   title: "EAES 380 Data Options"
@@ -78,6 +79,8 @@ website:
             href: geophysics/ak-wildfire-permafrost.qmd
           - text: "VCR Seismic Stratigraphy"
             href: geophysics/vcr-seismic-stratigraphy.qmd
+      - text: "Recordings"
+        href: recordings.qmd
     right:
       - icon: github
         text: GitHub
